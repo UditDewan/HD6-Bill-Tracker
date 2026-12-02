@@ -4555,12 +4555,12 @@
     "number": "HB652",
     "title": "Regards time frames for insurance policy nonrenewal notifications",
     "role": "cosponsor",
-    "status": "As Introduced",
-    "status_date": "2026-02-04",
-    "committee": "Natural Resources",
+    "status": "As Reported by the House Insurance Committee",
+    "status_date": "2026-12-01",
+    "committee": "Insurance",
     "chamber": "house",
-    "last_action": "Refer to Committee (House, Natural Resources Committee)",
-    "last_action_date": "2026-02-04",
+    "last_action": "Reported (House, Insurance Committee)",
+    "last_action_date": "2026-12-01",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb652",
     "topics": [
       "Commerce"
@@ -4575,6 +4575,11 @@
         "date": "2026-02-04",
         "chamber": "house",
         "action": "Refer to Committee (House, Natural Resources Committee)"
+      },
+      {
+        "date": "2026-12-01",
+        "chamber": "house",
+        "action": "Reported (House, Insurance Committee)"
       }
     ]
   },

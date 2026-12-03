@@ -4,11 +4,11 @@
     "title": "Enact the School Bus Safety Act",
     "role": "cosponsor",
     "status": "As Passed by the Senate",
-    "status_date": "2026-11-18",
+    "status_date": "2026-12-02",
     "committee": "Armed Services, Veterans Affairs and Public Safety",
     "chamber": "house",
-    "last_action": "Refused to concur in Senate amendments (House)",
-    "last_action_date": "2026-11-18",
+    "last_action": "Insist on amendments; asks for committee of conference (Senate)",
+    "last_action_date": "2026-12-02",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb3",
     "topics": [
       "Education",
@@ -70,6 +70,11 @@
         "date": "2026-11-18",
         "chamber": "house",
         "action": "Refused to concur in Senate amendments (House)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "senate",
+        "action": "Insist on amendments; asks for committee of conference (Senate)"
       }
     ]
   },
@@ -1772,12 +1777,12 @@
     "number": "HB180",
     "title": "Bar adverse employment action against precinct election officials",
     "role": "cosponsor",
-    "status": "As Introduced",
-    "status_date": "2025-03-26",
+    "status": "As Passed by the House",
+    "status_date": "2026-12-02",
     "committee": "Commerce and Labor",
     "chamber": "house",
-    "last_action": "Refer to Committee (House, Commerce and Labor Committee)",
-    "last_action_date": "2025-03-26",
+    "last_action": "Passed (House)",
+    "last_action_date": "2026-12-02",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb180",
     "topics": [
       "Elections",
@@ -1793,6 +1798,16 @@
         "date": "2025-03-26",
         "chamber": "house",
         "action": "Refer to Committee (House, Commerce and Labor Committee)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "house",
+        "action": "Reported (House, Commerce and Labor Committee)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "house",
+        "action": "Passed (House)"
       }
     ]
   },
@@ -4182,6 +4197,45 @@
     ]
   },
   {
+    "number": "HB560",
+    "title": "Enact the Protect Our Parents Act",
+    "role": "cosponsor",
+    "status": "As Passed by the House",
+    "status_date": "2026-12-02",
+    "committee": "Financial Institutions",
+    "chamber": "house",
+    "last_action": "Passed (House)",
+    "last_action_date": "2026-12-02",
+    "url": "https://www.legislature.ohio.gov/legislation/136/hb560",
+    "topics": [
+      "Commerce",
+      "Crimes, Corrections, and Law Enforcement",
+      "Health and Human Services"
+    ],
+    "history": [
+      {
+        "date": "2025-10-27",
+        "chamber": "house",
+        "action": "Introduced (House)"
+      },
+      {
+        "date": "2025-10-29",
+        "chamber": "house",
+        "action": "Refer to Committee (House, General Government Committee)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "house",
+        "action": "Reported (House, Financial Institutions Committee)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "house",
+        "action": "Passed (House)"
+      }
+    ]
+  },
+  {
     "number": "HB563",
     "title": "Regulate ticket sales",
     "role": "cosponsor",
@@ -4459,11 +4513,11 @@
     "title": "Allow driver's license or ID card to show Gold Star Family status",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-11-24",
-    "committee": "Veterans and Military Development",
+    "status_date": "2026-12-02",
+    "committee": "General Government",
     "chamber": "house",
-    "last_action": "Introduced (Senate)",
-    "last_action_date": "2026-11-24",
+    "last_action": "Refer to Committee (Senate, General Government Committee)",
+    "last_action_date": "2026-12-02",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb632",
     "topics": [
       "Military and Veterans",
@@ -4495,6 +4549,11 @@
         "date": "2026-11-24",
         "chamber": "senate",
         "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, General Government Committee)"
       }
     ]
   },
@@ -4555,12 +4614,12 @@
     "number": "HB652",
     "title": "Regards time frames for insurance policy nonrenewal notifications",
     "role": "cosponsor",
-    "status": "As Reported by the House Insurance Committee",
-    "status_date": "2026-12-01",
+    "status": "As Passed by the House",
+    "status_date": "2026-12-02",
     "committee": "Insurance",
     "chamber": "house",
-    "last_action": "Reported (House, Insurance Committee)",
-    "last_action_date": "2026-12-01",
+    "last_action": "Passed (House)",
+    "last_action_date": "2026-12-02",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb652",
     "topics": [
       "Commerce"
@@ -4580,6 +4639,11 @@
         "date": "2026-12-01",
         "chamber": "house",
         "action": "Reported (House, Insurance Committee)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "house",
+        "action": "Passed (House)"
       }
     ]
   },
@@ -4747,11 +4811,11 @@
     "title": "Regards juvenile offenders, qualification for employment",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-11-24",
-    "committee": "Community Revitalization",
+    "status_date": "2026-12-02",
+    "committee": "General Government",
     "chamber": "house",
-    "last_action": "Introduced (Senate)",
-    "last_action_date": "2026-11-24",
+    "last_action": "Refer to Committee (Senate, General Government Committee)",
+    "last_action_date": "2026-12-02",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb701",
     "topics": [
       "Courts and Civil Law",
@@ -4783,6 +4847,11 @@
         "date": "2026-11-24",
         "chamber": "senate",
         "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, General Government Committee)"
       }
     ]
   },
@@ -4865,11 +4934,11 @@
     "title": "Regards PACE program site expansion",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-11-24",
-    "committee": "Health",
+    "status_date": "2026-12-02",
+    "committee": "General Government",
     "chamber": "house",
-    "last_action": "Introduced (Senate)",
-    "last_action_date": "2026-11-24",
+    "last_action": "Refer to Committee (Senate, General Government Committee)",
+    "last_action_date": "2026-12-02",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb750",
     "topics": [
       "Health and Human Services"
@@ -4899,6 +4968,11 @@
         "date": "2026-11-24",
         "chamber": "senate",
         "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, General Government Committee)"
       }
     ]
   },
@@ -4955,6 +5029,45 @@
         "date": "2026-03-18",
         "chamber": "house",
         "action": "Refer to Committee (House, Agriculture Committee)"
+      }
+    ]
+  },
+  {
+    "number": "HB765",
+    "title": "Modify the affordable single-family home credit",
+    "role": "cosponsor",
+    "status": "As Passed by the House",
+    "status_date": "2026-12-02",
+    "committee": "Development",
+    "chamber": "house",
+    "last_action": "Passed (House)",
+    "last_action_date": "2026-12-02",
+    "url": "https://www.legislature.ohio.gov/legislation/136/hb765",
+    "topics": [
+      "Economic Development",
+      "Housing and Real Property",
+      "Taxation"
+    ],
+    "history": [
+      {
+        "date": "2026-03-16",
+        "chamber": "house",
+        "action": "Introduced (House)"
+      },
+      {
+        "date": "2026-03-25",
+        "chamber": "house",
+        "action": "Refer to Committee (House, Development Committee)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "house",
+        "action": "Reported (House, Development Committee)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "house",
+        "action": "Passed (House)"
       }
     ]
   },
@@ -5395,12 +5508,12 @@
     "number": "HB852",
     "title": "Require appointed police chief to complete officer basic training",
     "role": "cosponsor",
-    "status": "As Passed by the House",
-    "status_date": "2026-09-30",
-    "committee": "Finance",
+    "status": "As Reported by the Senate Armed Services, Veterans Affairs and Public Safety Committee",
+    "status_date": "2026-12-03",
+    "committee": "Armed Services, Veterans Affairs and Public Safety",
     "chamber": "house",
-    "last_action": "Refer to Committee (Senate, Finance Committee)",
-    "last_action_date": "2026-09-30",
+    "last_action": "Concurred in Senate amendments (House)",
+    "last_action_date": "2026-12-03",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb852",
     "topics": [
       "Crimes, Corrections, and Law Enforcement",
@@ -5438,6 +5551,21 @@
         "date": "2026-09-30",
         "chamber": "senate",
         "action": "Refer to Committee (Senate, Finance Committee)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "senate",
+        "action": "Reported (Senate, Armed Services, Veterans Affairs and Public Safety Committee)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
+      },
+      {
+        "date": "2026-12-03",
+        "chamber": "house",
+        "action": "Concurred in Senate amendments (House)"
       }
     ]
   },
@@ -5586,11 +5714,11 @@
     "title": "Regards information on and advertisement of adoptable children",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-11-24",
-    "committee": "Children and Human Services",
+    "status_date": "2026-12-02",
+    "committee": "General Government",
     "chamber": "house",
-    "last_action": "Introduced (Senate)",
-    "last_action_date": "2026-11-24",
+    "last_action": "Refer to Committee (Senate, General Government Committee)",
+    "last_action_date": "2026-12-02",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb865",
     "topics": [
       "Juvenile and Family Law"
@@ -5620,6 +5748,11 @@
         "date": "2026-11-24",
         "chamber": "senate",
         "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, General Government Committee)"
       }
     ]
   },
@@ -5734,6 +5867,44 @@
         "date": "2026-05-20",
         "chamber": "house",
         "action": "Refer to Committee (House, Arts, Athletics, and Tourism Committee)"
+      }
+    ]
+  },
+  {
+    "number": "HB945",
+    "title": "Regards regulation of hospice care programs",
+    "role": "cosponsor",
+    "status": "As Passed by the House",
+    "status_date": "2026-12-02",
+    "committee": "Health",
+    "chamber": "house",
+    "last_action": "Passed (House)",
+    "last_action_date": "2026-12-02",
+    "url": "https://www.legislature.ohio.gov/legislation/136/hb945",
+    "topics": [
+      "Health and Human Services",
+      "Occupational Licensing and Regulation"
+    ],
+    "history": [
+      {
+        "date": "2026-05-19",
+        "chamber": "house",
+        "action": "Introduced (House)"
+      },
+      {
+        "date": "2026-05-20",
+        "chamber": "house",
+        "action": "Refer to Committee (House, Arts, Athletics, and Tourism Committee)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "house",
+        "action": "Reported (House, Health Committee)"
+      },
+      {
+        "date": "2026-12-02",
+        "chamber": "house",
+        "action": "Passed (House)"
       }
     ]
   },

@@ -5508,7 +5508,7 @@
     "number": "HB852",
     "title": "Require appointed police chief to complete officer basic training",
     "role": "cosponsor",
-    "status": "As Reported by the Senate Armed Services, Veterans Affairs and Public Safety Committee",
+    "status": "As Passed by the Senate",
     "status_date": "2026-12-03",
     "committee": "Armed Services, Veterans Affairs and Public Safety",
     "chamber": "house",
@@ -6831,6 +6831,56 @@
         "date": "2026-05-13",
         "chamber": "house",
         "action": "Introduced and Referred to Committee (House, Natural Resources Committee)"
+      }
+    ]
+  },
+  {
+    "number": "HR566",
+    "title": "In memory of I. Ray Miller, Jr.",
+    "role": "primary",
+    "status": "As Adopted by the House",
+    "status_date": "2026-12-03",
+    "committee": null,
+    "chamber": "house",
+    "last_action": "Adopted (House)",
+    "last_action_date": "2026-12-03",
+    "url": "https://www.legislature.ohio.gov/legislation/136/hr566",
+    "topics": [],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "chamber": "house",
+        "action": "Adopted (House)"
+      },
+      {
+        "date": "2026-12-03",
+        "chamber": "house",
+        "action": "Adopted (House)"
+      }
+    ]
+  },
+  {
+    "number": "HR568",
+    "title": "In memory of Marilyn Ruth Stanford Slaby.",
+    "role": "primary",
+    "status": "As Adopted by the House",
+    "status_date": "2026-12-03",
+    "committee": null,
+    "chamber": "house",
+    "last_action": "Adopted (House)",
+    "last_action_date": "2026-12-03",
+    "url": "https://www.legislature.ohio.gov/legislation/136/hr568",
+    "topics": [],
+    "history": [
+      {
+        "date": "2026-12-02",
+        "chamber": "house",
+        "action": "Adopted (House)"
+      },
+      {
+        "date": "2026-12-03",
+        "chamber": "house",
+        "action": "Adopted (House)"
       }
     ]
   },

@@ -1778,11 +1778,11 @@
     "title": "Bar adverse employment action against precinct election officials",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-12-02",
+    "status_date": "2026-12-07",
     "committee": "Commerce and Labor",
     "chamber": "house",
-    "last_action": "Passed (House)",
-    "last_action_date": "2026-12-02",
+    "last_action": "Introduced (Senate)",
+    "last_action_date": "2026-12-07",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb180",
     "topics": [
       "Elections",
@@ -1808,6 +1808,11 @@
         "date": "2026-12-02",
         "chamber": "house",
         "action": "Passed (House)"
+      },
+      {
+        "date": "2026-12-07",
+        "chamber": "senate",
+        "action": "Introduced (Senate)"
       }
     ]
   },
@@ -4201,11 +4206,11 @@
     "title": "Enact the Protect Our Parents Act",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-12-02",
+    "status_date": "2026-12-07",
     "committee": "Financial Institutions",
     "chamber": "house",
-    "last_action": "Passed (House)",
-    "last_action_date": "2026-12-02",
+    "last_action": "Introduced (Senate)",
+    "last_action_date": "2026-12-07",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb560",
     "topics": [
       "Commerce",
@@ -4232,6 +4237,11 @@
         "date": "2026-12-02",
         "chamber": "house",
         "action": "Passed (House)"
+      },
+      {
+        "date": "2026-12-07",
+        "chamber": "senate",
+        "action": "Introduced (Senate)"
       }
     ]
   },
@@ -4615,11 +4625,11 @@
     "title": "Regards time frames for insurance policy nonrenewal notifications",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-12-02",
+    "status_date": "2026-12-07",
     "committee": "Insurance",
     "chamber": "house",
-    "last_action": "Passed (House)",
-    "last_action_date": "2026-12-02",
+    "last_action": "Introduced (Senate)",
+    "last_action_date": "2026-12-07",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb652",
     "topics": [
       "Commerce"
@@ -4644,6 +4654,11 @@
         "date": "2026-12-02",
         "chamber": "house",
         "action": "Passed (House)"
+      },
+      {
+        "date": "2026-12-07",
+        "chamber": "senate",
+        "action": "Introduced (Senate)"
       }
     ]
   },
@@ -5037,11 +5052,11 @@
     "title": "Modify the affordable single-family home credit",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-12-02",
+    "status_date": "2026-12-07",
     "committee": "Development",
     "chamber": "house",
-    "last_action": "Passed (House)",
-    "last_action_date": "2026-12-02",
+    "last_action": "Introduced (Senate)",
+    "last_action_date": "2026-12-07",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb765",
     "topics": [
       "Economic Development",
@@ -5068,6 +5083,11 @@
         "date": "2026-12-02",
         "chamber": "house",
         "action": "Passed (House)"
+      },
+      {
+        "date": "2026-12-07",
+        "chamber": "senate",
+        "action": "Introduced (Senate)"
       }
     ]
   },
@@ -5875,11 +5895,11 @@
     "title": "Regards regulation of hospice care programs",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-12-02",
+    "status_date": "2026-12-07",
     "committee": "Health",
     "chamber": "house",
-    "last_action": "Passed (House)",
-    "last_action_date": "2026-12-02",
+    "last_action": "Introduced (Senate)",
+    "last_action_date": "2026-12-07",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb945",
     "topics": [
       "Health and Human Services",
@@ -5905,6 +5925,11 @@
         "date": "2026-12-02",
         "chamber": "house",
         "action": "Passed (House)"
+      },
+      {
+        "date": "2026-12-07",
+        "chamber": "senate",
+        "action": "Introduced (Senate)"
       }
     ]
   },

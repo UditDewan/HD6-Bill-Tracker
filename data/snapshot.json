@@ -2089,12 +2089,12 @@
     "number": "HB211",
     "title": "Require consideration of caretaker status in criminal cases",
     "role": "cosponsor",
-    "status": "As Introduced",
-    "status_date": "2025-04-02",
-    "committee": "Public Safety",
+    "status": "As Reported by the House Judiciary Committee",
+    "status_date": "2026-12-14",
+    "committee": "Judiciary",
     "chamber": "house",
-    "last_action": "Refer to Committee (House, Public Safety Committee)",
-    "last_action_date": "2025-04-02",
+    "last_action": "Reported (House, Judiciary Committee)",
+    "last_action_date": "2026-12-14",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb211",
     "topics": [
       "Courts and Civil Law",
@@ -2110,6 +2110,11 @@
         "date": "2025-04-02",
         "chamber": "house",
         "action": "Refer to Committee (House, Public Safety Committee)"
+      },
+      {
+        "date": "2026-12-14",
+        "chamber": "house",
+        "action": "Reported (House, Judiciary Committee)"
       }
     ]
   },
@@ -4043,12 +4048,12 @@
     "number": "HB524",
     "title": "Impose penalties for AI models suggesting harming self or another",
     "role": "primary",
-    "status": "As Introduced",
-    "status_date": "2025-10-22",
-    "committee": "Local Government",
+    "status": "As Reported by the House Technology and Innovation Committee",
+    "status_date": "2026-12-14",
+    "committee": "Technology and Innovation",
     "chamber": "house",
-    "last_action": "Refer to Committee (House, Local Government Committee)",
-    "last_action_date": "2025-10-22",
+    "last_action": "Reported (House, Technology and Innovation Committee)",
+    "last_action_date": "2026-12-14",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb524",
     "topics": [
       "Commerce"
@@ -4063,6 +4068,11 @@
         "date": "2025-10-22",
         "chamber": "house",
         "action": "Refer to Committee (House, Local Government Committee)"
+      },
+      {
+        "date": "2026-12-14",
+        "chamber": "house",
+        "action": "Reported (House, Technology and Innovation Committee)"
       }
     ]
   },

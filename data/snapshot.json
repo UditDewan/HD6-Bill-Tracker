@@ -4,11 +4,11 @@
     "title": "Enact the School Bus Safety Act",
     "role": "cosponsor",
     "status": "As Passed by the Senate",
-    "status_date": "2026-12-02",
+    "status_date": "2026-12-15",
     "committee": "Armed Services, Veterans Affairs and Public Safety",
     "chamber": "house",
-    "last_action": "Insist on amendments; asks for committee of conference (Senate)",
-    "last_action_date": "2026-12-02",
+    "last_action": "Conference managers: Sens. - Gavarone, Johnson, DeMora (Senate)",
+    "last_action_date": "2026-12-15",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb3",
     "topics": [
       "Education",
@@ -75,6 +75,16 @@
         "date": "2026-12-02",
         "chamber": "senate",
         "action": "Insist on amendments; asks for committee of conference (Senate)"
+      },
+      {
+        "date": "2026-12-14",
+        "chamber": "house",
+        "action": "Conference managers: Reps. - Willis, Daniels, Glassburn (House)"
+      },
+      {
+        "date": "2026-12-15",
+        "chamber": "senate",
+        "action": "Conference managers: Sens. - Gavarone, Johnson, DeMora (Senate)"
       }
     ]
   },
@@ -1109,12 +1119,12 @@
     "number": "HB127",
     "title": "Permit schools to withhold directory information",
     "role": "cosponsor",
-    "status": "As Passed by the House",
-    "status_date": "2025-06-04",
-    "committee": "Government Oversight and Reform",
+    "status": "As Reported by the Senate Education Committee",
+    "status_date": "2026-12-15",
+    "committee": "Education",
     "chamber": "house",
-    "last_action": "Refer to Committee (Senate, Government Oversight and Reform Committee)",
-    "last_action_date": "2025-06-04",
+    "last_action": "Reported (Senate, Education Committee)",
+    "last_action_date": "2026-12-15",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb127",
     "topics": [
       "Education"
@@ -1149,6 +1159,11 @@
         "date": "2025-06-04",
         "chamber": "senate",
         "action": "Refer to Committee (Senate, Government Oversight and Reform Committee)"
+      },
+      {
+        "date": "2026-12-15",
+        "chamber": "senate",
+        "action": "Reported (Senate, Education Committee)"
       }
     ]
   },
@@ -1939,11 +1954,11 @@
     "title": "Create the Ohio Israel Trade and Innovation Partnership",
     "role": "cosponsor",
     "status": "As Reported by the House Development Committee",
-    "status_date": "2025-11-18",
+    "status_date": "2026-12-15",
     "committee": "Finance",
     "chamber": "house",
-    "last_action": "Refer to Committee (Senate, Finance Committee)",
-    "last_action_date": "2025-11-18",
+    "last_action": "Reported (Senate, Finance Committee)",
+    "last_action_date": "2026-12-15",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb188",
     "topics": [
       "Commerce",
@@ -1980,6 +1995,11 @@
         "date": "2025-11-18",
         "chamber": "senate",
         "action": "Refer to Committee (Senate, Finance Committee)"
+      },
+      {
+        "date": "2026-12-15",
+        "chamber": "senate",
+        "action": "Reported (Senate, Finance Committee)"
       }
     ]
   },
@@ -2197,12 +2217,12 @@
     "number": "HB217",
     "title": "Enact the Finding and Identifying with NamUs Data (FIND) Act",
     "role": "primary",
-    "status": "As Passed by the House",
-    "status_date": "2026-04-15",
-    "committee": "General Government",
+    "status": "As Reported by the Senate Armed Services, Veterans Affairs and Public Safety Committee",
+    "status_date": "2026-12-15",
+    "committee": "Armed Services, Veterans Affairs and Public Safety",
     "chamber": "house",
-    "last_action": "Refer to Committee (Senate, General Government Committee)",
-    "last_action_date": "2026-04-15",
+    "last_action": "Reported (Senate, Armed Services, Veterans Affairs and Public Safety Committee)",
+    "last_action_date": "2026-12-15",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb217",
     "topics": [
       "Crimes, Corrections, and Law Enforcement",
@@ -2238,6 +2258,11 @@
         "date": "2026-04-15",
         "chamber": "senate",
         "action": "Refer to Committee (Senate, General Government Committee)"
+      },
+      {
+        "date": "2026-12-15",
+        "chamber": "senate",
+        "action": "Reported (Senate, Armed Services, Veterans Affairs and Public Safety Committee)"
       }
     ]
   },
@@ -2273,12 +2298,12 @@
     "number": "HB220",
     "title": "Regards health insurance, Medicaid prior authorization",
     "role": "cosponsor",
-    "status": "As Passed by the House",
-    "status_date": "2026-04-15",
-    "committee": "General Government",
+    "status": "As Reported by the Senate Financial Institutions, Insurance and Technology Committee",
+    "status_date": "2026-12-15",
+    "committee": "Financial Institutions, Insurance and Technology",
     "chamber": "house",
-    "last_action": "Refer to Committee (Senate, General Government Committee)",
-    "last_action_date": "2026-04-15",
+    "last_action": "Reported (Senate, Financial Institutions, Insurance and Technology Committee)",
+    "last_action_date": "2026-12-15",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb220",
     "topics": [
       "Commerce",
@@ -2314,6 +2339,11 @@
         "date": "2026-04-15",
         "chamber": "senate",
         "action": "Refer to Committee (Senate, General Government Committee)"
+      },
+      {
+        "date": "2026-12-15",
+        "chamber": "senate",
+        "action": "Reported (Senate, Financial Institutions, Insurance and Technology Committee)"
       }
     ]
   },
@@ -2890,12 +2920,12 @@
     "number": "HB284",
     "title": "Require US-produced iron, steel be used on state-funded projects",
     "role": "cosponsor",
-    "status": "As Passed by the House",
-    "status_date": "2026-09-30",
+    "status": "As Reported by the Senate Finance Committee",
+    "status_date": "2026-12-15",
     "committee": "Finance",
     "chamber": "house",
-    "last_action": "Refer to Committee (Senate, Finance Committee)",
-    "last_action_date": "2026-09-30",
+    "last_action": "Reported (Senate, Finance Committee)",
+    "last_action_date": "2026-12-15",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb284",
     "topics": [
       "Economic Development",
@@ -2931,6 +2961,11 @@
         "date": "2026-09-30",
         "chamber": "senate",
         "action": "Refer to Committee (Senate, Finance Committee)"
+      },
+      {
+        "date": "2026-12-15",
+        "chamber": "senate",
+        "action": "Reported (Senate, Finance Committee)"
       }
     ]
   },

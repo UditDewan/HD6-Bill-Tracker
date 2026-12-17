@@ -4,11 +4,11 @@
     "title": "Enact the School Bus Safety Act",
     "role": "cosponsor",
     "status": "As Passed by the Senate",
-    "status_date": "2026-12-15",
-    "committee": "Armed Services, Veterans Affairs and Public Safety",
+    "status_date": "2026-12-17",
+    "committee": "Conference Committee on H.B. 3",
     "chamber": "house",
-    "last_action": "Conference managers: Sens. - Gavarone, Johnson, DeMora (Senate)",
-    "last_action_date": "2026-12-15",
+    "last_action": "Conference report agreed to (Senate, Conference Committee on H.B. 3 Committee)",
+    "last_action_date": "2026-12-17",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb3",
     "topics": [
       "Education",
@@ -85,6 +85,11 @@
         "date": "2026-12-15",
         "chamber": "senate",
         "action": "Conference managers: Sens. - Gavarone, Johnson, DeMora (Senate)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Conference report agreed to (Senate, Conference Committee on H.B. 3 Committee)"
       }
     ]
   },
@@ -1119,12 +1124,12 @@
     "number": "HB127",
     "title": "Permit schools to withhold directory information",
     "role": "cosponsor",
-    "status": "As Reported by the Senate Education Committee",
-    "status_date": "2026-12-15",
+    "status": "As Passed by the Senate",
+    "status_date": "2026-12-17",
     "committee": "Education",
     "chamber": "house",
-    "last_action": "Reported (Senate, Education Committee)",
-    "last_action_date": "2026-12-15",
+    "last_action": "Passed (Senate)",
+    "last_action_date": "2026-12-17",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb127",
     "topics": [
       "Education"
@@ -1164,6 +1169,11 @@
         "date": "2026-12-15",
         "chamber": "senate",
         "action": "Reported (Senate, Education Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
       }
     ]
   },
@@ -1369,12 +1379,12 @@
     "number": "HB141",
     "title": "Regards prescribed pediatric extended care centers",
     "role": "cosponsor",
-    "status": "As Passed by the House",
-    "status_date": "2025-06-25",
-    "committee": "Agriculture and Natural Resources",
+    "status": "As Passed by the Senate",
+    "status_date": "2026-12-17",
+    "committee": "Health",
     "chamber": "house",
-    "last_action": "Refer to Committee (Senate, Agriculture and Natural Resources Committee)",
-    "last_action_date": "2025-06-25",
+    "last_action": "Passed (Senate)",
+    "last_action_date": "2026-12-17",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb141",
     "topics": [
       "Health and Human Services"
@@ -1409,6 +1419,16 @@
         "date": "2025-06-25",
         "chamber": "senate",
         "action": "Refer to Committee (Senate, Agriculture and Natural Resources Committee)"
+      },
+      {
+        "date": "2026-12-16",
+        "chamber": "senate",
+        "action": "Reported (Senate, Health Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
       }
     ]
   },
@@ -1793,11 +1813,11 @@
     "title": "Bar adverse employment action against precinct election officials",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-12-07",
-    "committee": "Commerce and Labor",
+    "status_date": "2026-12-16",
+    "committee": "General Government",
     "chamber": "house",
-    "last_action": "Introduced (Senate)",
-    "last_action_date": "2026-12-07",
+    "last_action": "Refer to Committee (Senate, General Government Committee)",
+    "last_action_date": "2026-12-16",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb180",
     "topics": [
       "Elections",
@@ -1828,6 +1848,11 @@
         "date": "2026-12-07",
         "chamber": "senate",
         "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2026-12-16",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, General Government Committee)"
       }
     ]
   },
@@ -1954,11 +1979,11 @@
     "title": "Create the Ohio Israel Trade and Innovation Partnership",
     "role": "cosponsor",
     "status": "As Reported by the House Development Committee",
-    "status_date": "2026-12-15",
+    "status_date": "2026-12-17",
     "committee": "Finance",
     "chamber": "house",
-    "last_action": "Reported (Senate, Finance Committee)",
-    "last_action_date": "2026-12-15",
+    "last_action": "Passed (Senate)",
+    "last_action_date": "2026-12-17",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb188",
     "topics": [
       "Commerce",
@@ -2000,6 +2025,11 @@
         "date": "2026-12-15",
         "chamber": "senate",
         "action": "Reported (Senate, Finance Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
       }
     ]
   },
@@ -2217,12 +2247,12 @@
     "number": "HB217",
     "title": "Enact the Finding and Identifying with NamUs Data (FIND) Act",
     "role": "primary",
-    "status": "As Reported by the Senate Armed Services, Veterans Affairs and Public Safety Committee",
-    "status_date": "2026-12-15",
+    "status": "As Passed by the Senate",
+    "status_date": "2026-12-17",
     "committee": "Armed Services, Veterans Affairs and Public Safety",
     "chamber": "house",
-    "last_action": "Reported (Senate, Armed Services, Veterans Affairs and Public Safety Committee)",
-    "last_action_date": "2026-12-15",
+    "last_action": "Passed (Senate)",
+    "last_action_date": "2026-12-17",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb217",
     "topics": [
       "Crimes, Corrections, and Law Enforcement",
@@ -2263,6 +2293,11 @@
         "date": "2026-12-15",
         "chamber": "senate",
         "action": "Reported (Senate, Armed Services, Veterans Affairs and Public Safety Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
       }
     ]
   },
@@ -2298,12 +2333,12 @@
     "number": "HB220",
     "title": "Regards health insurance, Medicaid prior authorization",
     "role": "cosponsor",
-    "status": "As Reported by the Senate Financial Institutions, Insurance and Technology Committee",
-    "status_date": "2026-12-15",
+    "status": "As Passed by the Senate",
+    "status_date": "2026-12-17",
     "committee": "Financial Institutions, Insurance and Technology",
     "chamber": "house",
-    "last_action": "Reported (Senate, Financial Institutions, Insurance and Technology Committee)",
-    "last_action_date": "2026-12-15",
+    "last_action": "Passed (Senate)",
+    "last_action_date": "2026-12-17",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb220",
     "topics": [
       "Commerce",
@@ -2344,6 +2379,11 @@
         "date": "2026-12-15",
         "chamber": "senate",
         "action": "Reported (Senate, Financial Institutions, Insurance and Technology Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
       }
     ]
   },
@@ -2920,12 +2960,12 @@
     "number": "HB284",
     "title": "Require US-produced iron, steel be used on state-funded projects",
     "role": "cosponsor",
-    "status": "As Reported by the Senate Finance Committee",
-    "status_date": "2026-12-15",
+    "status": "As Passed by the Senate",
+    "status_date": "2026-12-17",
     "committee": "Finance",
     "chamber": "house",
-    "last_action": "Reported (Senate, Finance Committee)",
-    "last_action_date": "2026-12-15",
+    "last_action": "Passed (Senate)",
+    "last_action_date": "2026-12-17",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb284",
     "topics": [
       "Economic Development",
@@ -2966,6 +3006,11 @@
         "date": "2026-12-15",
         "chamber": "senate",
         "action": "Reported (Senate, Finance Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
       }
     ]
   },
@@ -3387,12 +3432,12 @@
     "number": "HB339",
     "title": "Allow surviving spouse to retain Purple Heart license plate",
     "role": "cosponsor",
-    "status": "As Passed by the House",
-    "status_date": "2026-06-10",
-    "committee": "Finance",
+    "status": "As Passed by the Senate",
+    "status_date": "2026-12-17",
+    "committee": "Transportation",
     "chamber": "house",
-    "last_action": "Refer to Committee (Senate, Finance Committee)",
-    "last_action_date": "2026-06-10",
+    "last_action": "Passed (Senate)",
+    "last_action_date": "2026-12-17",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb339",
     "topics": [
       "Military and Veterans",
@@ -3429,6 +3474,16 @@
         "date": "2026-06-10",
         "chamber": "senate",
         "action": "Refer to Committee (Senate, Finance Committee)"
+      },
+      {
+        "date": "2026-12-16",
+        "chamber": "senate",
+        "action": "Reported (Senate, Transportation Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
       }
     ]
   },
@@ -4251,11 +4306,11 @@
     "title": "Enact the Protect Our Parents Act",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-12-07",
-    "committee": "Financial Institutions",
+    "status_date": "2026-12-16",
+    "committee": "General Government",
     "chamber": "house",
-    "last_action": "Introduced (Senate)",
-    "last_action_date": "2026-12-07",
+    "last_action": "Refer to Committee (Senate, General Government Committee)",
+    "last_action_date": "2026-12-16",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb560",
     "topics": [
       "Commerce",
@@ -4287,6 +4342,11 @@
         "date": "2026-12-07",
         "chamber": "senate",
         "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2026-12-16",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, General Government Committee)"
       }
     ]
   },
@@ -4341,12 +4401,12 @@
     "number": "HB582",
     "title": "Regards embalmers, funeral directors, and crematories",
     "role": "cosponsor",
-    "status": "As Passed by the House",
-    "status_date": "2026-06-10",
-    "committee": "Finance",
+    "status": "As Passed by the Senate",
+    "status_date": "2026-12-17",
+    "committee": "Government Oversight and Reform",
     "chamber": "house",
-    "last_action": "Refer to Committee (Senate, Finance Committee)",
-    "last_action_date": "2026-06-10",
+    "last_action": "Reported (Senate, Government Oversight and Reform Committee)",
+    "last_action_date": "2026-12-17",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb582",
     "topics": [
       "Commerce",
@@ -4382,6 +4442,16 @@
         "date": "2026-06-10",
         "chamber": "senate",
         "action": "Refer to Committee (Senate, Finance Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Reported (Senate, Government Oversight and Reform Committee)"
       }
     ]
   },
@@ -4616,12 +4686,12 @@
     "number": "HB639",
     "title": "Create defense to nuisance claims re: racing facilities",
     "role": "cosponsor",
-    "status": "As Re-Referred to the Senate Judiciary Committee",
-    "status_date": "2026-11-18",
+    "status": "As Passed by the Senate",
+    "status_date": "2026-12-17",
     "committee": "Judiciary",
     "chamber": "house",
-    "last_action": "Re-referred (Senate, Judiciary Committee)",
-    "last_action_date": "2026-11-18",
+    "last_action": "Passed (Senate)",
+    "last_action_date": "2026-12-17",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb639",
     "topics": [
       "Commerce",
@@ -4662,6 +4732,16 @@
         "date": "2026-11-18",
         "chamber": "senate",
         "action": "Re-referred (Senate, Judiciary Committee)"
+      },
+      {
+        "date": "2026-12-16",
+        "chamber": "senate",
+        "action": "Reported (Senate, Judiciary Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
       }
     ]
   },
@@ -4670,11 +4750,11 @@
     "title": "Regards time frames for insurance policy nonrenewal notifications",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-12-07",
-    "committee": "Insurance",
+    "status_date": "2026-12-16",
+    "committee": "General Government",
     "chamber": "house",
-    "last_action": "Introduced (Senate)",
-    "last_action_date": "2026-12-07",
+    "last_action": "Refer to Committee (Senate, General Government Committee)",
+    "last_action_date": "2026-12-16",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb652",
     "topics": [
       "Commerce"
@@ -4704,6 +4784,11 @@
         "date": "2026-12-07",
         "chamber": "senate",
         "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2026-12-16",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, General Government Committee)"
       }
     ]
   },
@@ -4946,12 +5031,12 @@
     "number": "HB732",
     "title": "Create the Ohio, The Heart of It All Pass program",
     "role": "cosponsor",
-    "status": "As Passed by the House",
-    "status_date": "2026-06-02",
-    "committee": "Finance",
+    "status": "As Passed by the Senate",
+    "status_date": "2026-12-17",
+    "committee": "Government Oversight and Reform",
     "chamber": "house",
-    "last_action": "Refer to Committee (Senate, Finance Committee)",
-    "last_action_date": "2026-06-02",
+    "last_action": "Passed (Senate)",
+    "last_action_date": "2026-12-17",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb732",
     "topics": [
       "Economic Development"
@@ -4986,6 +5071,16 @@
         "date": "2026-06-02",
         "chamber": "senate",
         "action": "Refer to Committee (Senate, Finance Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Reported (Senate, Government Oversight and Reform Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
       }
     ]
   },
@@ -5097,11 +5192,11 @@
     "title": "Modify the affordable single-family home credit",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-12-07",
-    "committee": "Development",
+    "status_date": "2026-12-16",
+    "committee": "General Government",
     "chamber": "house",
-    "last_action": "Introduced (Senate)",
-    "last_action_date": "2026-12-07",
+    "last_action": "Refer to Committee (Senate, General Government Committee)",
+    "last_action_date": "2026-12-16",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb765",
     "topics": [
       "Economic Development",
@@ -5133,6 +5228,11 @@
         "date": "2026-12-07",
         "chamber": "senate",
         "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2026-12-16",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, General Government Committee)"
       }
     ]
   },
@@ -5940,11 +6040,11 @@
     "title": "Regards regulation of hospice care programs",
     "role": "cosponsor",
     "status": "As Passed by the House",
-    "status_date": "2026-12-07",
-    "committee": "Health",
+    "status_date": "2026-12-16",
+    "committee": "General Government",
     "chamber": "house",
-    "last_action": "Introduced (Senate)",
-    "last_action_date": "2026-12-07",
+    "last_action": "Refer to Committee (Senate, General Government Committee)",
+    "last_action_date": "2026-12-16",
     "url": "https://www.legislature.ohio.gov/legislation/136/hb945",
     "topics": [
       "Health and Human Services",
@@ -5975,6 +6075,11 @@
         "date": "2026-12-07",
         "chamber": "senate",
         "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2026-12-16",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, General Government Committee)"
       }
     ]
   },

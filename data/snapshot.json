@@ -3,7 +3,7 @@
     "number": "HB3",
     "title": "Enact the School Bus Safety Act",
     "role": "cosponsor",
-    "status": "As Passed by the Senate",
+    "status": "As Reported by the Committee of Conference",
     "status_date": "2026-12-17",
     "committee": "Conference Committee on H.B. 3",
     "chamber": "house",
@@ -7589,6 +7589,64 @@
     ]
   },
   {
+    "number": "SB119",
+    "title": "Designate the Freedom Parkway",
+    "role": "cosponsor",
+    "status": "As Passed by the House",
+    "status_date": "2026-12-17",
+    "committee": "Transportation",
+    "chamber": "senate",
+    "last_action": "Concurred in House amendments (Senate)",
+    "last_action_date": "2026-12-17",
+    "url": "https://www.legislature.ohio.gov/legislation/136/sb119",
+    "topics": [
+      "Special Designations",
+      "Transportation"
+    ],
+    "history": [
+      {
+        "date": "2025-02-25",
+        "chamber": "senate",
+        "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2025-02-26",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, Transportation Committee)"
+      },
+      {
+        "date": "2025-06-11",
+        "chamber": "senate",
+        "action": "Reported (Senate, Transportation Committee)"
+      },
+      {
+        "date": "2025-06-18",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
+      },
+      {
+        "date": "2025-06-23",
+        "chamber": "house",
+        "action": "Introduced (House)"
+      },
+      {
+        "date": "2025-09-12",
+        "chamber": "house",
+        "action": "Refer to Committee (House, Transportation Committee)"
+      },
+      {
+        "date": "2026-12-16",
+        "chamber": "house",
+        "action": "Reported (House, Transportation Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Concurred in House amendments (Senate)"
+      }
+    ]
+  },
+  {
     "number": "SB138",
     "title": "Modify alcohol, drug addiction, and mental health services laws",
     "role": "cosponsor",
@@ -8010,6 +8068,107 @@
     ]
   },
   {
+    "number": "SB225",
+    "title": "Expand the Address Confidentiality Program",
+    "role": "cosponsor",
+    "status": "As Passed by the House",
+    "status_date": "2026-12-17",
+    "committee": "Transportation",
+    "chamber": "senate",
+    "last_action": "Concurred in House amendments (Senate)",
+    "last_action_date": "2026-12-17",
+    "url": "https://www.legislature.ohio.gov/legislation/136/sb225",
+    "topics": [
+      "Crimes, Corrections, and Law Enforcement",
+      "State and Local Government"
+    ],
+    "history": [
+      {
+        "date": "2025-06-18",
+        "chamber": "senate",
+        "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2025-06-25",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, Agriculture and Natural Resources Committee)"
+      },
+      {
+        "date": "2026-05-20",
+        "chamber": "senate",
+        "action": "Reported (Senate, Judiciary Committee)"
+      },
+      {
+        "date": "2026-05-20",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
+      },
+      {
+        "date": "2026-05-26",
+        "chamber": "house",
+        "action": "Introduced (House)"
+      },
+      {
+        "date": "2026-05-27",
+        "chamber": "house",
+        "action": "Refer to Committee (House, Transportation Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Concurred in House amendments (Senate)"
+      }
+    ]
+  },
+  {
+    "number": "SB230",
+    "title": "Authorize pharmacists to test, treat certain health conditions",
+    "role": "cosponsor",
+    "status": "As Passed by the House",
+    "status_date": "2026-11-10",
+    "committee": "Judiciary",
+    "chamber": "senate",
+    "last_action": "Refer to Committee (House, Judiciary Committee)",
+    "last_action_date": "2026-11-10",
+    "url": "https://www.legislature.ohio.gov/legislation/136/sb230",
+    "topics": [
+      "Health and Human Services",
+      "Occupational Licensing and Regulation"
+    ],
+    "history": [
+      {
+        "date": "2025-07-07",
+        "chamber": "senate",
+        "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2025-10-01",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, Health Committee)"
+      },
+      {
+        "date": "2026-06-10",
+        "chamber": "senate",
+        "action": "Reported (Senate, Health Committee)"
+      },
+      {
+        "date": "2026-06-11",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
+      },
+      {
+        "date": "2026-06-16",
+        "chamber": "house",
+        "action": "Introduced (House)"
+      },
+      {
+        "date": "2026-11-10",
+        "chamber": "house",
+        "action": "Refer to Committee (House, Judiciary Committee)"
+      }
+    ]
+  },
+  {
     "number": "SB262",
     "title": "Require construction contracts note variation from standard form",
     "role": "cosponsor",
@@ -8196,6 +8355,166 @@
       },
       {
         "date": "2026-06-11",
+        "chamber": "senate",
+        "action": "Concurred in House amendments (Senate)"
+      }
+    ]
+  },
+  {
+    "number": "SB320",
+    "title": "Enter into the Athletic Trainer Compact",
+    "role": "cosponsor",
+    "status": "As Passed by the House",
+    "status_date": "2026-12-17",
+    "committee": "Veterans and Military Development",
+    "chamber": "senate",
+    "last_action": "Concurred in House amendments (Senate)",
+    "last_action_date": "2026-12-17",
+    "url": "https://www.legislature.ohio.gov/legislation/136/sb320",
+    "topics": [
+      "Health and Human Services",
+      "Occupational Licensing and Regulation"
+    ],
+    "history": [
+      {
+        "date": "2025-11-10",
+        "chamber": "senate",
+        "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2025-11-18",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, Finance Committee)"
+      },
+      {
+        "date": "2026-03-25",
+        "chamber": "senate",
+        "action": "Reported (Senate, Health Committee)"
+      },
+      {
+        "date": "2026-04-15",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
+      },
+      {
+        "date": "2026-04-21",
+        "chamber": "house",
+        "action": "Introduced (House)"
+      },
+      {
+        "date": "2026-05-13",
+        "chamber": "house",
+        "action": "Refer to Committee (House, Veterans and Military Development Committee)"
+      },
+      {
+        "date": "2026-12-17",
+        "chamber": "senate",
+        "action": "Concurred in House amendments (Senate)"
+      }
+    ]
+  },
+  {
+    "number": "SB331",
+    "title": "Allow certain public hospitality employees to accept gratuities",
+    "role": "cosponsor",
+    "status": "As Passed by the House",
+    "status_date": "2026-12-16",
+    "committee": "General Government",
+    "chamber": "senate",
+    "last_action": "Reported (House, General Government Committee)",
+    "last_action_date": "2026-12-16",
+    "url": "https://www.legislature.ohio.gov/legislation/136/sb331",
+    "topics": [
+      "Employment",
+      "Retirement",
+      "State and Local Government"
+    ],
+    "history": [
+      {
+        "date": "2025-11-25",
+        "chamber": "senate",
+        "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2026-02-11",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, General Government Committee)"
+      },
+      {
+        "date": "2026-05-19",
+        "chamber": "senate",
+        "action": "Reported (Senate, Workforce Development Committee)"
+      },
+      {
+        "date": "2026-06-03",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
+      },
+      {
+        "date": "2026-06-04",
+        "chamber": "house",
+        "action": "Introduced (House)"
+      },
+      {
+        "date": "2026-06-09",
+        "chamber": "house",
+        "action": "Refer to Committee (House, General Government Committee)"
+      },
+      {
+        "date": "2026-12-16",
+        "chamber": "house",
+        "action": "Reported (House, General Government Committee)"
+      }
+    ]
+  },
+  {
+    "number": "SB398",
+    "title": "Create the Adopt a Trail Program",
+    "role": "cosponsor",
+    "status": "As Passed by the House",
+    "status_date": "2026-12-17",
+    "committee": "Judiciary",
+    "chamber": "senate",
+    "last_action": "Concurred in House amendments (Senate)",
+    "last_action_date": "2026-12-17",
+    "url": "https://www.legislature.ohio.gov/legislation/136/sb398",
+    "topics": [
+      "Environment and Natural Resources",
+      "State and Local Government"
+    ],
+    "history": [
+      {
+        "date": "2026-03-23",
+        "chamber": "senate",
+        "action": "Introduced (Senate)"
+      },
+      {
+        "date": "2026-03-25",
+        "chamber": "senate",
+        "action": "Refer to Committee (Senate, Education Committee)"
+      },
+      {
+        "date": "2026-06-10",
+        "chamber": "senate",
+        "action": "Reported (Senate, Agriculture and Natural Resources Committee)"
+      },
+      {
+        "date": "2026-06-11",
+        "chamber": "senate",
+        "action": "Passed (Senate)"
+      },
+      {
+        "date": "2026-06-16",
+        "chamber": "house",
+        "action": "Introduced (House)"
+      },
+      {
+        "date": "2026-11-10",
+        "chamber": "house",
+        "action": "Refer to Committee (House, Judiciary Committee)"
+      },
+      {
+        "date": "2026-12-17",
         "chamber": "senate",
         "action": "Concurred in House amendments (Senate)"
       }
